@@ -8,7 +8,7 @@
 
   <li><h3>Cluster-computing</h3>
     <ul>
-      <li>USF clusters and creating accounts</li>
+      <li><a href=wiki/markdowns/creating_cluster_accounts.md>USF clusters and creating accounts</href></li>
       <li>Making the most of your cluster storage-space</li>
       <li>Available software</li>
       <li>Requesting software</li>
