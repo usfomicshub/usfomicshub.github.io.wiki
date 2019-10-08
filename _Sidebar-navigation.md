@@ -2,13 +2,13 @@
   <li><h3>About</h3>
     <ul>
       <li>USF Genomics Program</li>
-      <li><a href="wiki/markdowns/Hub_FAQ.md">USF Omics Hub: FAQ</href></li>
+      <li><a href="wiki/markdowns/Hub_FAQ.md">USF Omics Hub: FAQ</a></li>
     </ul>
   </li>
 
   <li><h3>Cluster-computing</h3>
     <ul>
-      <li><a href=wiki/markdowns/creating_cluster_accounts.md>USF clusters and creating accounts</href></li>
+      <li><a href=wiki/markdowns/creating_cluster_accounts.md>USF clusters and creating accounts</a></li>
       <li>Making the most of your cluster storage-space</li>
       <li>Available software</li>
       <li>Requesting software</li>
