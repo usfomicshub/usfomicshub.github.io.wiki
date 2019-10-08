@@ -2,7 +2,7 @@
   <li><h3>About</h3>
     <ul>
       <li>USF Genomics Program</li>
-      <li>USF Omics Hub: FAQ</li>
+      <li><a href=wiki/markdowns/Hub_FAQ.md>USF Omics Hub: FAQ</href></li>
     </ul>
   </li>
 
