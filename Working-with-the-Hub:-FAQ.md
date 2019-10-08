@@ -19,11 +19,9 @@
 ## What is included in consultation, and when would I have to start paying?
 * Once we receive your request, we schedule an approximately one-hour meeting with you to discuss your needs and how we can fulfill them. The content of this initial meeting will vary by request: for example if you are seeking sequencing- and/or analysis-quotes and details for a grant-application, you will meet with our Core-Facility expert and lead data-scientist/grant-writing expert. If you are developing an experimental plan or looking for trouble-shooting help on existing projects or analyses, you will meet with our Brain Trust of widely-experienced data-scientists who can offer you advice and ideas. We work with you.
 
-After the initial consultation, a Service Plan will be made by the consultant for the client to approve or change. Included in this Service Plan will be any services requested and an estimated timeline for services to be provided. All work beyond the initial 4 hours of consultation (including preparation of the Service Plan) will be invoiced. You will be notified before time becomes billable.
+*After the initial consultation, a Service Plan will be made by the consultant for the client to approve or change. Included in this Service Plan will be any services requested and an estimated timeline for services to be provided. All work beyond the initial 4 hours of consultation (including preparation of the Service Plan) will be invoiced. You will be notified before time becomes billable.
 
 <a href>Click here</href> to view our full Service Request Policies and Procedures.
-
-Updated October 2019
 
 ***
 
