@@ -8,7 +8,7 @@
 
   <li><h3>Cluster-computing</h3>
     <ul>
-      <li><a href=wiki/markdowns/creating_cluster_accounts.md>USF clusters and creating accounts</a></li>
+      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/creating_cluster_accounts.md>USF clusters and creating accounts</a></li>
       <li>Making the most of your cluster storage-space</li>
       <li>Available software</li>
       <li>Requesting software</li>
