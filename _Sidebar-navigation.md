@@ -19,7 +19,7 @@
 
   <li><h3>Grant-application boilerplate</h3>
     <ul>
-      <li><a href=wiki/markdowns/facilities_and_resources.md>USF Genomics Core: Facilities and Resources</a></li>
+      <li><a href="https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/facilities_and_resources.md">USF Genomics Core: Facilities and Resources</a></li>
     </ul>
   </li>
 
