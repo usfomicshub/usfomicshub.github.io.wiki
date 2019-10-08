@@ -13,7 +13,7 @@
       <li>Available software</li>
       <li>Requesting software</li>
       <li>How to use Hub-installed software</li>
-      <li>For omicshub developers: Installing shared-use software and tools on RRA</li>  
+      <li><a href=wiki/markdowns/README_Hub_RRA_installs-JO.md>For omicshub developers: Installing shared-use software and tools on RRA</href></li>  
     </ul>
   </li>
 
