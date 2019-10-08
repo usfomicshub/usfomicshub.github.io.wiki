@@ -27,7 +27,7 @@
 
   <li><h3>Pipelines and Tutorials</h3>
     <ul>
-      <li>Gene-function enrichment analysis</li>
+      <li><a href=code/GO_analysis/make.GO.bubble.plot.essential.genes.JO.Rmd>Gene-function enrichment analysis</href></li>
       <li>RNAseq: differential-expression analysis</li>
       <li>Data-visualization: Plotting your data in R</li>
       <li>Microbiome: 16S data-analysis</li>
