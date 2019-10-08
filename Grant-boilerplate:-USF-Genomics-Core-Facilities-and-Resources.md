@@ -3,11 +3,11 @@
 **Laboratory:**  The USF Genomics Core laboratory facilities are on the 3rd floor of the Interdisciplinary Research Building (IDRB) in the USF Research Park.  The ~3000 sq. ft. BSL2 laboratory space is equipped for cell biological and molecular biological experiments. The USF Genomics Core facility offers/encourages one-on-one consultation with a team of experienced bench and computational scientists on experimental design, sample preparation and data analysis for USF researchers. 
 
 The USF Genomics Core laboratory facilities house the following instrumentation:
-Next-Gen Sequencers: 10x Chromium with Single-Cell Controller, Illumina MiSeq, Illumina NextSeq-550.
+_Next-Gen Sequencers:_ 10x Chromium with Single-Cell Controller, Illumina MiSeq, Illumina NextSeq-550.
 
-Instrumentation for sample library-prep and quality-assurance: Covaris M220 for DNA framentation, Agilent TapeStation 2200 for DNA and RNA quality assessment, Stratagene mx3005p qPCR for DNA library quantification, and an Invitrogen Qubit 2.0 fluorometer for DNA- and RNA-sample quantitation.
+_Instrumentation for sample library-prep and quality-assurance:_ Covaris M220 for DNA framentation, Agilent TapeStation 2200 for DNA and RNA quality assessment, Stratagene mx3005p qPCR for DNA library quantification, and an Invitrogen Qubit 2.0 fluorometer for DNA- and RNA-sample quantitation.
 
-Instrumentation for cell culture: Three four-foot class II biosafety cabinets, four mixed-gas incubators, two Leica microscopes, an Eppendorf 5810 centrifuge
+_Instrumentation for cell culture:_ Three four-foot class II biosafety cabinets, four mixed-gas incubators, two Leica microscopes, an Eppendorf 5810 centrifuge
 
 These facilities are additionally fully equipped with refrigerators, -20°C and -80°C freezers, thermocyclers, bench top centrifuges, heatblocks, and vortexers.
 
