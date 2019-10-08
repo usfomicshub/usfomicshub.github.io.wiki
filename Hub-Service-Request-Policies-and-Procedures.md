@@ -1,7 +1,7 @@
-USF Omics Hub
-Service Request Policies
+<h1 style align="center">USF Omics Hub Service-Request Policies and Procedures</h1>
 
-1. Service Policies
+
+## 1. Service Policies ##
 * a. It is the user’s responsibility to ensure that all regulatory and compliance requirements are met for the study.
 * b. For each project/request for computational support, consultation will be provided to advice on the study design and methodology.
   * i. Up to 4 hours of free support is provided per PI each fiscal year.
@@ -9,7 +9,7 @@ Service Request Policies
 * c. All work beyond the initial 4 hours of consultation and Service Plan will be invoiced.
 * d. All data generated through the USF Genomics Hub services will be stored for up to 6 months, pending storage availability. After this time, the data will be erased from the Genomics Cluster storage. Users must transfer their data or back it up to a separate location by this time or they will forfeit the data generated.
 
-2. Publication Policy
+## 2. Publication Policy ##
 * a. Consideration for authorship should be based on the accepted criteria for most journals. Failure to adequately assign authorship for contributions to your project will preclude your future access to USF Genomics Program resources.
   * i. Fees for computational support do not preclude or replace authorship.
 * b. All publications must include the following statement in the acknowledgements section of publications:
