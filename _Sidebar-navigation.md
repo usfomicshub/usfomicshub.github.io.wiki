@@ -13,13 +13,13 @@
       <li>Available software</li>
       <li>Requesting software</li>
       <li>How to use Hub-installed software</li>
-      <li><a href=wiki/markdowns/README_Hub_RRA_installs-JO.md>For omicshub developers: Installing shared-use software and tools on RRA</href></li>  
+      <li><a href=wiki/markdowns/README_Hub_RRA_installs-JO.md>For omicshub developers: Installing shared-use software and tools on RRA</a></li>  
     </ul>
   </li>
 
   <li><h3>Grant-application boilerplate</h3>
     <ul>
-      <li><a href=wiki/markdowns/facilities_and_resources.md>USF Genomics Core: Facilities and Resources</href></li>
+      <li><a href=wiki/markdowns/facilities_and_resources.md>USF Genomics Core: Facilities and Resources</a></li>
     </ul>
   </li>
 
@@ -27,7 +27,7 @@
 
   <li><h3>Pipelines and Tutorials</h3>
     <ul>
-      <li><a href=code/GO_analysis/R/GO_pipeline_draft_JO.md>Gene-function enrichment analysis</href></li>
+      <li><a href=code/GO_analysis/R/GO_pipeline_draft_JO.md>Gene-function enrichment analysis</a></li>
       <li>RNAseq: differential-expression analysis</li>
       <li>Data-visualization: Plotting your data in R</li>
       <li>Microbiome: 16S data-analysis</li>
