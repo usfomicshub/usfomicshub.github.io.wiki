@@ -28,10 +28,10 @@
 
   <li><h3>Pipelines and Tutorials</h3>
     <ul>
-      <li><a href=code/GO_analysis/R/GO_pipeline_draft_JO.md>Gene-function enrichment analysis</a></li>
+      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/code/GO_analysis/R/GO_pipeline_draft_JO.md>Gene-function enrichment analysis</a></li>
       <li>RNAseq: differential-expression analysis</li>
       <li>Data-visualization: Plotting your data in R</li>
-      <li>Microbiome: 16S data-analysis</li>
+      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/code/Microbiome_pipeline/AS.dada2.tutorial-JO.html>Microbiome: 16S data-analysis</a></li>
     </ul>
   </li>
 
