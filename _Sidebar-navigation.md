@@ -1,7 +1,7 @@
 <ul>
   <li><h3>About</h3>
     <ul>
-      <li>USF Genomics Program</li>
+      <li><a href=https://health.usf.edu/publichealth/ghidr/genomics>USF Genomics Program</li>
       <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/Hub_FAQ.md>USF Omics Hub: FAQ</a></li>
       <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/hub_policies_and_procedures.md>Hub policies and procedures</a></li>
     </ul>
