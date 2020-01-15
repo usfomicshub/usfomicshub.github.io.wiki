@@ -14,7 +14,7 @@
       <li>Available software</li>
       <li>Requesting software</li>
       <li>How to use Hub-installed software</li>
-      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_Hub_RRA_installs-JO.md>For omicshub developers: Installing shared-use software and tools on RRA</a></li>  
+      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_Hub_RRA_installs_for_developers-JO.md>For omicshub developers: Installing shared-use software and tools on RRA</a></li>  
     </ul>
   </li>
 
