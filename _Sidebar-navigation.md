@@ -9,6 +9,7 @@
 
   <li><h3>Cluster-computing: A supplement for USF Omics researchers</h3>
     <ul>
+      <li><a href=https://www.usf.edu/it/research-computing/what-is-rc/index.aspx>USF Research Computing</a></li>
       <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/creating_cluster_accounts.md>USF clusters and creating accounts</a></li>
       <li>Making the most of your cluster storage-space</li>
       <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_using_Hub_RRA_installs-JO.md>Available software</li>
