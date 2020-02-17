@@ -21,7 +21,7 @@
     * [Part I: UNIX](https://github.com/usfomicshub/usfomicshub.github.io/tree/master/RNA-seq_Training_Scripts)
     * [Part II: Visualizing your data in R](https://github.com/usfomicshub/usfomicshub.github.io/tree/master/R_training)
     * [Part III: Gene-function enrichment analysis](https://github.com/usfomicshub/usfomicshub.github.io/tree/master/code/GO_analysis/R)
-  * [Microbiome: 16S data-analysis](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/code/Microbiome_pipeline)
+  * [Microbiome: 16S data-analysis](https://github.com/usfomicshub/usfomicshub.github.io/tree/master/Microbiome_Workshop_Materials)
 
 
 
