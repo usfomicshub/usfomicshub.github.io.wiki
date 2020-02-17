@@ -1,39 +1,25 @@
-<ul>
-  <li><h3>About</h3>
-    <ul>
-      <li><a href=https://health.usf.edu/publichealth/ghidr/genomics>USF Genomics Program</li>
-      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/Hub_FAQ.md>USF Omics Hub: FAQ</a></li>
-      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/hub_policies_and_procedures.md>Hub policies and procedures</a></li>
-    </ul>
-  </li>
+### About
+  * [USF Genomics Program](https://health.usf.edu/publichealth/ghidr/genomics)
+  * [USF Omics Hub: FAQ](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/Hub_FAQ.md)
+  * [Hub policies and procedures](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/hub_policies_and_procedures.md)
 
-  <li><h3>Cluster-computing: A supplement for USF Omics researchers</h3>
-    <ul>
-      <li><a href=https://www.usf.edu/it/research-computing/what-is-rc/index.aspx>USF Research Computing</a></li>
-      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/creating_cluster_accounts.md>USF clusters and creating accounts</a></li>
-      <li>Making the most of your cluster storage-space</li>
-      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_using_Hub_RRA_installs-JO.md>Available software</li>
-      <li>Requesting software</li>
-      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_using_Hub_RRA_installs-JO.md#loading-and-using-software>How to use Hub-installed software</li>
-      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_Hub_RRA_installs_for_developers-JO.md>For omicshub developers: Installing shared-use software and tools on RRA</a></li>  
-    </ul>
-  </li>
+### Grant-application boilerplate
+  * [USF Genomics Core: Facilities and Resources](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/facilities_and_resources.md)
 
-  <li><h3>Grant-application boilerplate</h3>
-    <ul>
-      <li><a href="https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/facilities_and_resources.md">USF Genomics Core: Facilities and Resources</a></li>
-    </ul>
-  </li>
+### Cluster-computing: A supplement for USF Omics researchers
+  * [USF clusters and creating accounts](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/creating_cluster_accounts.md)
+  * Making the most of your cluster storage-space
+  * [Available software](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_using_Hub_RRA_installs-JO.md)
+  * Requesting software
+  * [How to use Hub-installed software](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_using_Hub_RRA_installs-JO.md#loading-and-using-software)
+  * [For omicshub developers: Installing shared-use software and tools on RRA](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_Hub_RRA_installs_for_developers-JO.md)
+  * [USF Research Computing](https://www.usf.edu/it/research-computing/what-is-rc/index.aspx)
+      
+### Pipelines and Tutorials
+  * [Gene-function enrichment analysis](https://github.com/usfomicshub/usfomicshub.github.io/tree/master/code/GO_analysis/R)
+  * [RNAseq: differential-expression analysis]()
+  * [Data-visualization: Plotting your data in R](https://github.com/usfomicshub/usfomicshub.github.io/tree/master/R_training)
+  * [Microbiome: 16S data-analysis](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/code/Microbiome_pipeline)
 
 
 
-  <li><h3>Pipelines and Tutorials</h3>
-    <ul>
-      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/tree/master/code/GO_analysis/R>Functional enrichment analysis</a></li>
-      <li>RNAseq: differential-expression analysis</li>
-      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/tree/master/R_training>Data-visualization: Plotting your data in R</li>
-      <li><a href=https://github.com/usfomicshub/usfomicshub.github.io/blob/master/code/Microbiome_pipeline/AS.dada2.tutorial-JO.html>Microbiome: 16S data-analysis</a></li>
-    </ul>
-  </li>
-
-</ul>
