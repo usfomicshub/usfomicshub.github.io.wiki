@@ -16,9 +16,11 @@
   * [USF Research Computing](https://www.usf.edu/it/research-computing/what-is-rc/index.aspx)
       
 ### Pipelines and Tutorials
-  * [Gene-function enrichment analysis](https://github.com/usfomicshub/usfomicshub.github.io/tree/master/code/GO_analysis/R)
-  * [RNAseq: differential-expression analysis]()
-  * [Data-visualization: Plotting your data in R](https://github.com/usfomicshub/usfomicshub.github.io/tree/master/R_training)
+  
+  * RNAseq: differential-expression analysis  
+    * [Part I: UNIX](https://github.com/usfomicshub/usfomicshub.github.io/tree/master/RNA-seq_Training_Scripts)
+    * [Part II: Visualizing your data in R](https://github.com/usfomicshub/usfomicshub.github.io/tree/master/R_training)
+    * [Part III: Gene-function enrichment analysis](https://github.com/usfomicshub/usfomicshub.github.io/tree/master/code/GO_analysis/R)
   * [Microbiome: 16S data-analysis](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/code/Microbiome_pipeline)
 
 
