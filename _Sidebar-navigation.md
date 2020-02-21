@@ -8,12 +8,11 @@
 
 ### Cluster-computing: A supplement for USF Omics researchers
   * [USF clusters and creating accounts](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/creating_cluster_accounts.md)
-  * Making the most of your cluster storage-space
   * [Available software](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_using_Hub_RRA_installs-JO.md)
   * Requesting software
   * [How to use Hub-installed software](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_using_Hub_RRA_installs-JO.md#loading-and-using-software)
   * [For omicshub developers: Installing shared-use software and tools on RRA](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_Hub_RRA_installs_for_developers-JO.md)
-  * [USF Research Computing](https://www.usf.edu/it/research-computing/what-is-rc/index.aspx)
+  * [USF Research Computing documentation wiki](https://wiki.rc.usf.edu/index.php/Main_Page)
       
 ### Pipelines and Tutorials
   
