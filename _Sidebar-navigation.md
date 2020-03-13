@@ -1,6 +1,6 @@
 ### About
   * [USF Genomics Program](https://health.usf.edu/publichealth/ghidr/genomics)
-  * [USF Omics Hub: FAQ](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/Hub_FAQ.md)
+  * [USF Omics Hub: FAQ](https://usfomicshub.github.io/faq)
   * [Hub policies and procedures](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/hub_policies_and_procedures.md)
 
 ### Grant-application boilerplate
