@@ -7,7 +7,7 @@
   * [USF Genomics Core: Facilities and Resources](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/facilities_and_resources.md)
 
 ### Cluster-computing: A supplement for USF Omics researchers
-  * [USF clusters and creating accounts](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/creating_cluster_accounts.md)
+  * [USF clusters and creating accounts](https://usfomicshub.github.io/cluster_access/)
   * [Available software](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_using_Hub_RRA_installs-JO.md)
   * Requesting software
   * [How to use Hub-installed software](https://github.com/usfomicshub/usfomicshub.github.io/blob/master/wiki/markdowns/README_using_Hub_RRA_installs-JO.md#loading-and-using-software)
